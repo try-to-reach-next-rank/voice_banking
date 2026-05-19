@@ -1,0 +1,6 @@
+services:
+  voice-banking:
+    build: .
+    container_name: voice-banking
+    volumes:
+      - .:/app
